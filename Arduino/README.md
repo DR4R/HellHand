@@ -23,6 +23,7 @@
 
 ```
 
-* **메인 소스 karlkwon Ver :**  https://github.com/karlkwon/geared_hand - 전체 로직 및 컴포넌트 포함
- 
+### 📍 메인 소스 (karlkwon  Ver)
+* **Repository:** [GitHub 바로가기](https://github.com/karlkwon/geared_hand)
+* **설명:** 프로젝트의 전체 로직, 라이브러리 및 컴포넌트 소스가 포함된 통합 버전입니다. 
 
